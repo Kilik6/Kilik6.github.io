@@ -1,4 +1,4 @@
 {
   "ios": {"min_version": "1.0.9"},
-  "android": {"min_version": "1.0.6"}
+  "android": {"min_version": "1.0.9"}
 }
