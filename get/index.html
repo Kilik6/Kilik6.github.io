@@ -4,57 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>下載《夜市翻牌》</title>
-  <meta name="description" content="開一間自己的雞排攤，逛一條會動的台灣夜市！iPhone、Android 都能玩。">
-  <meta property="og:title" content="夜市翻牌 - 台灣夜市模擬經營">
-  <meta property="og:description" content="開一間自己的雞排攤，逛一條會動的台灣夜市！iPhone、Android 都能玩。">
-  <meta property="og:image" content="https://kilik6.github.io/get/og.jpg">
-  <meta property="og:url" content="https://kilik6.github.io/get/">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="icon.png">
-  <script>
-    // 一個網址給 IG 等社群用：iPhone/iPad 跳 App Store、Android 跳 Google Play，其他裝置顯示兩個按鈕。
-    // 網址可加 ?src=xxx 標記來源（預設 instagram），會帶進 Google Play 的來源統計。
-    (function () {
-      var IOS = 'https://apps.apple.com/tw/app/id6838307083';
-      var src = (new URLSearchParams(location.search).get('src') || 'instagram').replace(/[^\w-]/g, '').slice(0, 30);
-      var PLAY = 'https://play.google.com/store/apps/details?id=com.kilik6.nightmarketmatch&referrer=' +
-        encodeURIComponent('utm_source=' + src + '&utm_medium=link&utm_campaign=get');
-      window.STORE = { ios: IOS, play: PLAY };
-      var ua = navigator.userAgent || '';
-      // iPadOS 13 起預設回報成 Mac：用觸控點數分辨
-      var isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-      var isAndroid = /Android/i.test(ua);
-      if (isIOS) location.replace(IOS);
-      else if (isAndroid) location.replace(PLAY);
-    })();
-  </script>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
-      background: radial-gradient(circle at 50% 0%, rgba(255,181,71,.35), transparent 60%), linear-gradient(#2c2147, #16121F);
-      color: #FBF1DC; font-family: -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; text-align: center; }
-    main { max-width: 360px; width: 100%; }
-    img { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 12px 30px rgba(0,0,0,.5); }
-    h1 { margin: 18px 0 6px; font-size: 28px; letter-spacing: 2px; }
-    p { margin: 0 0 24px; color: #F3E6D2; opacity: .85; line-height: 1.6; }
-    a.btn { display: block; margin: 12px 0; padding: 14px 18px; border-radius: 14px; font-size: 18px; font-weight: 800;
-      text-decoration: none; color: #3b2300; background: #FFC861; box-shadow: 0 4px 0 #c98a1e; }
-    a.btn.play { background: #6FD0B4; color: #0f3b2f; box-shadow: 0 4px 0 #3c9a7f; }
-    small { display: block; margin-top: 20px; opacity: .6; }
-    small a { color: #FFC861; }
-  </style>
+  <!-- 舊網址：轉到 /nightmarket/（保留 ?src= 等參數） -->
+  <script>location.replace('/nightmarket/' + location.search);</script>
+  <meta http-equiv="refresh" content="0; url=/nightmarket/">
 </head>
-<body>
-  <main>
-    <img src="icon.png" alt="夜市翻牌圖示">
-    <h1>夜市翻牌</h1>
-    <p>開一間自己的雞排攤，<br>逛一條會動的台灣夜市！</p>
-    <a class="btn" id="ios" href="https://apps.apple.com/tw/app/id6838307083">iPhone／iPad 下載（App Store）</a>
-    <a class="btn play" id="play" href="https://play.google.com/store/apps/details?id=com.kilik6.nightmarketmatch">Android 下載（Google Play）</a>
-    <small><a href="/night-market-match/">遊戲介紹</a></small>
-  </main>
-  <script>
-    if (window.STORE) document.getElementById('play').href = window.STORE.play;
-  </script>
-</body>
+<body><a href="/nightmarket/">前往夜市翻牌下載頁</a></body>
 </html>
